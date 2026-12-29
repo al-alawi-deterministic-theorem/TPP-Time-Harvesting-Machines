@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you cite or reference this work on Time-Harvesting Machines or the TPP Framework, please use the metadata below."
+type: report
+title: "Time-Harvesting Machines: Generating Electrical Power from Phase-Locked Time Crystals via the Four Temporal Orthogonal Patterns (TPP) System"
+abstract: "A theoretical and architectural technical note establishing the physical blueprint for Time-Harvesting Machines based on the Theory of Temporal Orthogonal Patterns (TPP). It documents the chronological precedence (September 3, 2026 press disclosure and December 15, 2026 Zenodo archival DOI: 10.5281/zenodo.25258727) prior to late-December 2026 experimental demonstrations of contactless phonon-mediated phase-locking in coupled time crystals, and formulates a falsifiable four-oscillator orthogonal closure prediction."
+authors:
+  - family-names: "Al Alawi"
+    given-names: "Abdulrahman"
+    city: "Tabuk"
+    country: "SA"
+    email: "hcsp.engineering@gmail.com"
+version: 1.0.0
+date-released: 2026-12-29
+url: "https://github.com"
+repository-code: "https://github.com"
+keywords:
+  - "Time-Harvesting Machines"
+  - "Four Temporal Orthogonal Patterns"
+  - "TPP System"
+  - "Temporal Phase Synchronization"
+  - "Time Crystals"
+  - "Quantum Entanglement"
+  - "Zero Decoherence"
+  - "Abdulrahman Al Alawi"
+  - "Theoretical Physics"
+references:
+  - type: generic
+    title: "Temporal Orthogonal Patterns (TPP): A Geometric Framework Bridging Relativity and Quantum Mechanics"
+    authors:
+      - family-names: "Al Alawi"
+        given-names: "Abdulrahman"
+    year: 2026
+    month: 12
+    doi: "10.5281/zenodo.25258727"
+    url: "https://doi.org"
+  - type: article
+    title: "Synchronization in coherently and dissipatively coupled spinor polariton time crystals"
+    authors:
+      - family-names: "Carraro-Haddad"
+        given-names: "I."
+      - family-names: "Kuznetsov"
+        given-names: "A. S."
+      - family-names: "Fainstein"
+        given-names: "A."
+    journal: "Nature Communications"
+    volume: 17
+    start: 12278
+    year: 2026
+    month: 12
+    doi: "10.1038/s41467-026-79765-2"
