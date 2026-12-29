@@ -1,4 +1,6 @@
 # TPP-Time-Harvesting-Machines
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25758498)
+
 # Time-Harvesting Machines: Generating Electrical Power from Phase-Locked Time Crystals via the Four Temporal Orthogonal Patterns (TPP) System
 
 **Author:** Abdulrahman Al Alawi  
